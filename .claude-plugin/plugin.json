@@ -1,0 +1,9 @@
+{
+  "name": "5e-figure",
+  "version": "0.1.0",
+  "description": "5E AI 그림 엔진: 시험지용 흑백 과학 그림 만들기(기출 그림 2만 장 참고)·고치기·교과서/기출 그림 바꾸기. ChatGPT(Codex) 로그인으로 동작.",
+  "author": { "name": "seungyeon980808-pixel" },
+  "repository": "https://github.com/seungyeon980808-pixel/5e-figure",
+  "license": "AGPL-3.0-only",
+  "keywords": ["figure", "그림", "시험지", "과학", "5E"]
+}

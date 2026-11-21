@@ -1,0 +1,8 @@
+{
+  "name": "5e-figure",
+  "owner": { "name": "seungyeon980808-pixel" },
+  "plugins": [
+    { "name": "5e-figure", "source": "./", "description": "5E AI 그림 엔진 (시험지용 과학 그림 만들기·고치기·교과서/기출 그림 바꾸기)", "version": "0.1.0" }
+  ],
+  "metadata": { "description": "5E AI 그림 엔진을 Claude Code에서 쓰는 플러그인" }
+}

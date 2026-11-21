@@ -1,0 +1,94 @@
+{
+ "from": "5E (https://github.com/seungyeon980808-pixel/5E, AGPL-3.0)",
+ "branch": "release/1.7.2",
+ "head": "e6b1c9aecd1d00fc43c79dee832d507b0b7831b2",
+ "headDate": "2026-11-19T22:51:07+09:00",
+ "copiedAt": "2026-11-21T14:15:05.145Z",
+ "uncommittedInSource": true,
+ "files": {
+  "js/ai-figure/edit.js": {
+   "sha256": "a2ab399b0dd12ab1d627176d8e5221d4fb5c3ca31bef206067b2de9079d855d7",
+   "bytes": 13679,
+   "dirty": true
+  },
+  "js/ai-figure/expand.js": {
+   "sha256": "bf97f93eb54ecc55e2c77be147657bc5541f6359b8bdb27fe4aa0a45acc34931",
+   "bytes": 1494,
+   "dirty": true
+  },
+  "js/ai-figure/index.js": {
+   "sha256": "1b843d962562a0407b61b6815582554eb3d173200f12f67297f67803b8b6347f",
+   "bytes": 15171,
+   "dirty": true
+  },
+  "js/ai-figure/labels.js": {
+   "sha256": "66646f7a4dd3f402fdba9f406fb3ad5b981ecff5044b7032db0d7d0814774a33",
+   "bytes": 3923,
+   "dirty": true
+  },
+  "js/ai-figure/make-figure.js": {
+   "sha256": "274c86c3bc9389827c8638827f6e6daab81d371a5c9ec7813acf66df5c203a0d",
+   "bytes": 5564,
+   "dirty": true
+  },
+  "js/ai-figure/prompt.js": {
+   "sha256": "4f650dd7a1a182a64d31dc4bacafd575d1af9a3bb6dc05ac5fb391d8aae7abd4",
+   "bytes": 23032,
+   "dirty": true
+  },
+  "js/ai-figure/reference-images.js": {
+   "sha256": "c9efd6dfa23df2fa3e60755c14681c712363065031d13bde1b9af2062e9d7ba9",
+   "bytes": 7105,
+   "dirty": false
+  },
+  "js/ai-figure/retrieve.js": {
+   "sha256": "5275b245bcff03e62b9c77f73fdc8a455ba2e88f24aebe26a0d133a0a273f2c4",
+   "bytes": 7223,
+   "dirty": false
+  },
+  "js/ai-grayscale-png.js": {
+   "sha256": "c1f3fa0a7614674dc7701f8af3de86f8a13100f88206c942d0adb5d2ed193a9f",
+   "bytes": 3137,
+   "dirty": true
+  },
+  "js/ai-engine-flags.js": {
+   "sha256": "1a7e89e3bfb8570c27172394dabcc9b8a3660dc4795abbf28bc12ddfbeea0645",
+   "bytes": 5495,
+   "dirty": true
+  },
+  "js/library/image-hosts.js": {
+   "sha256": "5e8c7bc7cdddec2b852d78536f1ffd287d0bc678ab511eab3fbe419024697688",
+   "bytes": 5167,
+   "dirty": false
+  },
+  "js/ai-image-convert-check.js": {
+   "sha256": "1b138a2021e6a75dbd9b060960eeb450fba716e6275805963fe72f92b35dff2a",
+   "bytes": 12746,
+   "dirty": true
+  },
+  "desktop/ai-direct-image.cjs": {
+   "sha256": "224f09bba48cacc9012f83cdf47f6b4e26d445de96acfcefc249b9ec86b09fdd",
+   "bytes": 15735,
+   "dirty": true
+  },
+  "assets/ai-figure/tags-hak.jsonl": {
+   "sha256": "82867d9a66e0fade4a594bddd5ce8341365dedac21b9d83c7450c7dcbceff0b3",
+   "bytes": 3781594,
+   "dirty": false
+  },
+  "assets/ai-figure/tags.jsonl": {
+   "sha256": "252d8ea017718b20948448679dd1045d266c01cd03ee84548224b3d56a024819",
+   "bytes": 3455841,
+   "dirty": false
+  },
+  "assets/ai-figure/taxonomy.json": {
+   "sha256": "bad34bf71a64f41d5cfbd21a54fe7dd5abf58d862ca5b8e7e704fecfd7a746e0",
+   "bytes": 1431,
+   "dirty": false
+  },
+  "js/ai-image-label-run.js (지시문만 뽑음)": {
+   "sha256": "1a6476d1317c4dfc95e64b95ac078ace83946b4a562ca99d6383c5c3ede2c32d",
+   "dirty": true
+  }
+ }
+}

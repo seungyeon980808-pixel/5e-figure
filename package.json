@@ -1,0 +1,10 @@
+{
+  "name": "5e-figure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "5E AI 그림 엔진을 앱 밖에서 쓰는 명령줄·Claude Code 스킬 (시험지용 과학 그림 만들기·고치기·교과서/기출 그림 바꾸기)",
+  "license": "AGPL-3.0-only",
+  "engines": { "node": ">=20" },
+  "bin": { "5e-figure": "figure.mjs" }
+}

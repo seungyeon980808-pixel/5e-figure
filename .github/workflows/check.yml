@@ -1,0 +1,43 @@
+name: 윈도우·맥에서 돌려 보기
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  dry:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: 로그인 없이 세 명령 연결 시험
+        run: node test/dry.mjs
+      - name: 설치 확인(로그인 항목은 실패가 정상)
+        run: node figure.mjs doctor || true
+      - name: 기출 참고 그림 서버
+        shell: bash
+        run: node figure.mjs doctor | grep -q "✅ 기출 참고 그림 서버"
+  install:
+    runs-on: windows-latest
+    env:
+      EXAM_MAKER_SKIP_LOGIN: '1'
+    strategy:
+      fail-fast: false
+      matrix:
+        how: [irm-ps51, irm-pwsh]
+    steps:
+      - name: 한 번에 설치 (README 명령 그대로, 윈도우 PowerShell 5.1)
+        if: matrix.how == 'irm-ps51'
+        shell: cmd
+        run: powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/install.ps1 | iex"
+      - name: 한 번에 설치 (PowerShell 7)
+        if: matrix.how == 'irm-pwsh'
+        shell: pwsh
+        run: irm "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/install.ps1" | iex
+      - name: 플러그인·명령 확인
+        shell: pwsh
+        run: |
+          $p = (claude plugin list 2>&1) -join "`n"; Write-Host $p
+          if ($p -notmatch '5e-figure@5e-figure') { exit 1 }
+          node "$HOME\.claude\plugins\marketplaces\5e-figure\test\dry.mjs"

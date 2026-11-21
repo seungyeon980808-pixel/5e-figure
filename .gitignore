@@ -1,0 +1,8 @@
+# 시험 그림·결과는 올리지 않는다.
+figure-*/
+*.pdf
+*.hwp
+*.hwpx
+node_modules/
+.DS_Store
+Thumbs.db
