@@ -62,7 +62,7 @@ else { Write-Host "  브라우저가 열리면 ChatGPT 계정으로 로그인하
 Step "5/5 설치 확인"
 $root = Join-Path $HOME '.claude\plugins\marketplaces\5e-figure'
 $fig = Join-Path $root 'figure.mjs'
-if (Test-Path $fig) { node $fig doctor | Out-Host } else { Warn "플러그인 폴더를 찾지 못했습니다: $root"; $fail += 'plugin-folder' }
+if (Test-Path $fig) { node $fig doctor | Out-Host; $global:LASTEXITCODE = 0 } else { Warn "플러그인 폴더를 찾지 못했습니다: $root"; $fail += 'plugin-folder' }
 
 Write-Host ""
 if ($fail.Count -eq 0) {
@@ -70,3 +70,4 @@ if ($fail.Count -eq 0) {
 } else {
   Write-Host ("다 되지 않은 것: " + ($fail -join ', ') + " — PowerShell을 다시 열고 이 설치를 한 번 더 실행해 보세요.") -ForegroundColor Yellow
 }
+$global:LASTEXITCODE = 0   # 설치 확인의 「로그인 안 됨」 같은 안내가 설치 실패로 읽히지 않게

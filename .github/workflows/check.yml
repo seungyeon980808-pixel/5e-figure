@@ -17,7 +17,9 @@ jobs:
         run: node figure.mjs doctor || true
       - name: 기출 참고 그림 서버
         shell: bash
-        run: node figure.mjs doctor | grep -q "✅ 기출 참고 그림 서버"
+        run: |
+          node figure.mjs doctor > doctor.txt || true
+          grep -q "✅ 기출 참고 그림 서버" doctor.txt
   install:
     runs-on: windows-latest
     env:
